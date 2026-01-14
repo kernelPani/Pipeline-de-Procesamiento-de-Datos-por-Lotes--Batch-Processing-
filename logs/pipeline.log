@@ -1,0 +1,18 @@
+2026-01-13 17:43:19,312 - INFO - Starting Batch Pipeline Job...
+2026-01-13 17:43:19,314 - INFO - Step 1: Ingestion
+2026-01-13 17:43:19,605 - INFO - Step 2: Processing
+2026-01-13 17:43:19,718 - INFO - Step 3: Reporting
+2026-01-13 17:43:53,851 - INFO - Starting Batch Pipeline Job...
+2026-01-13 17:43:53,851 - INFO - Step 1: Ingestion
+2026-01-13 17:43:53,912 - INFO - Step 2: Processing
+2026-01-13 17:43:53,946 - INFO - Step 3: Reporting
+2026-01-13 17:43:54,222 - INFO - Step 4: Notification
+2026-01-13 17:43:54,223 - INFO - Email sent: Daily Financial Report - 2026-01-13 | Attachment: C:\Users\SISTEMAS\Documents\Antigravity Projects\Pipeline de Procesamiento de Datos por Lotes (Batch Processing)\data\reports\Financial_Report_20260113_174353.xlsx
+2026-01-13 17:43:54,225 - INFO - Pipeline completed successfully.
+2026-01-13 17:44:41,162 - INFO - Starting Batch Pipeline Job...
+2026-01-13 17:44:41,164 - INFO - Step 1: Ingestion
+2026-01-13 17:44:41,218 - INFO - Step 2: Processing
+2026-01-13 17:44:41,254 - INFO - Step 3: Reporting
+2026-01-13 17:44:41,471 - INFO - Step 4: Notification
+2026-01-13 17:44:41,472 - INFO - Email sent: Daily Financial Report - 2026-01-13 | Attachment: C:\Users\SISTEMAS\Documents\Antigravity Projects\Pipeline de Procesamiento de Datos por Lotes (Batch Processing)\data\reports\Financial_Report_20260113_174441.xlsx
+2026-01-13 17:44:41,472 - INFO - Pipeline completed successfully.
